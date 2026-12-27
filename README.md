@@ -5,6 +5,9 @@ Tải file cài đặt mới nhất tại mục **Releases**.
 
 ## Lịch sử cập nhật (Patch Notes)
 
+### v1.0.5 (2026-12-27)
+- **Acc farm — Gọn giao diện**: Gỡ bỏ ô *Chạy lại mỗi … phút* (do bot đã tự hẹn lịch theo đạo lâu nhất của từng acc); đặt thời gian lặp dự phòng là **190 phút** cho trường hợp acc không bật Thu thập hoặc không đọc được đồng hồ.
+
 ### v1.0.4 (2026-12-27)
 - **Acc farm — Đợi các đạo vào hết mỏ & hẹn lịch thông minh theo từng acc**:
   - Sau mỗi lần thả farm, bot mở **TÓM TẮT ĐỘI** đợi toàn bộ các đạo đã ngồi vào mỏ (xẻng xanh / `Thu thập...`), rồi đọc thời gian còn lại của **đạo lâu nhất** để hẹn chính xác thời điểm quay lại acc đó (lưu vào `farm.json` và hiển thị `→ HH:mm` trên bảng Acc farm).
