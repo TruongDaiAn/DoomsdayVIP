@@ -5,6 +5,11 @@ Tải file cài đặt mới nhất tại mục **Releases**.
 
 ## Lịch sử cập nhật (Patch Notes)
 
+### v1.0.4 (2026-12-27)
+- **Acc farm — Đợi các đạo vào hết mỏ & hẹn lịch thông minh theo từng acc**:
+  - Sau mỗi lần thả farm, bot mở **TÓM TẮT ĐỘI** đợi toàn bộ các đạo đã ngồi vào mỏ (xẻng xanh / `Thu thập...`), rồi đọc thời gian còn lại của **đạo lâu nhất** để hẹn chính xác thời điểm quay lại acc đó (lưu vào `farm.json` và hiển thị `→ HH:mm` trên bảng Acc farm).
+  - Xếp lượt theo giờ kết thúc sớm nhất của từng acc; nếu **2 acc kết thúc cùng thời điểm**, acc lưu thời gian trước sẽ được chạy trước rồi mới đến acc sau.
+
 ### v1.0.3 (2026-12-27)
 - **Đăng nhập / Đổi tài khoản ổn định hơn trên máy yếu**: Tự động chờ `2s` và bấm lại tối đa `5` lần nếu sau khi bấm nút màn hình chưa chuyển trang (áp dụng cho cả các nút trong game lẫn trang đăng nhập IGG; tự dừng bấm ngay khi trang đang tải hoặc xuất hiện captcha).
 
