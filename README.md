@@ -5,6 +5,10 @@ Tải file cài đặt mới nhất tại mục **Releases**.
 
 ## Lịch sử cập nhật (Patch Notes)
 
+### v1.0.7 (2026-12-28)
+- **Tạm dừng thông minh khi chạm/di chuột**: Khi bạn di chuyển chuột, bot tạm dừng ngay tại đúng thao tác đang chạy (đóng băng đồng hồ timeout, không giật chuột và không bắn lỗi rác vào log) rồi tự tiếp tục đúng bước đó sau khi chuột đứng yên **2 giây**.
+- **Chờ tải màn hình tối đa 10 giây cho máy yếu**: Khi chuyển trang/mở bảng, nếu ảnh khớp bot bấm luôn; nếu máy yếu load chậm, bot kiên nhẫn chờ tối đa **10 giây** trên toàn bộ các module thay vì báo lỗi sớm sau `1–5s`.
+
 ### v1.0.6 (2026-12-28)
 - **Thủy Chiến (Water War) — Sửa lỗi kẹt ở màn Kết thúc trận chiến**: Bổ sung biến thể mẫu nhận diện dòng *"Nhấn vào bất kỳ đâu để tiếp tục."* (`ww_end_2.png`) và dùng `FindBest` với ngưỡng `0.70` để không bị trượt khi nền mờ phía sau thay đổi sáng/tối theo bản đồ.
 
