@@ -5,6 +5,9 @@ Tải file cài đặt mới nhất tại mục **Releases**.
 
 ## Lịch sử cập nhật (Patch Notes)
 
+### v1.0.6 (2026-12-28)
+- **Thủy Chiến (Water War) — Sửa lỗi kẹt ở màn Kết thúc trận chiến**: Bổ sung biến thể mẫu nhận diện dòng *"Nhấn vào bất kỳ đâu để tiếp tục."* (`ww_end_2.png`) và dùng `FindBest` với ngưỡng `0.70` để không bị trượt khi nền mờ phía sau thay đổi sáng/tối theo bản đồ.
+
 ### v1.0.5 (2026-12-27)
 - **Acc farm — Gọn giao diện**: Gỡ bỏ ô *Chạy lại mỗi … phút* (do bot đã tự hẹn lịch theo đạo lâu nhất của từng acc); đặt thời gian lặp dự phòng là **190 phút** cho trường hợp acc không bật Thu thập hoặc không đọc được đồng hồ.
 
