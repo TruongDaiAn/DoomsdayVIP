@@ -12,6 +12,7 @@ Tải file cài đặt mới nhất tại mục **Releases**.
   - Tự nhận diện màn hình kẹt (web IGG, khung Chat mở đè, AFK, dấu `X` vàng, nút quay lại, màn tải game) để tua ngược về điểm an toàn và chạy lại đúng bước/đạo/tác vụ vừa gián đoạn.
   - **Không tự tắt bot** khi 1 acc gặp lỗi: lỗi tạm thời tự tua lại tối đa 3 lần (vẫn lỗi thì tạm hoãn 10 phút, captcha hoãn nhóm email 20 phút); lỗi chốt an toàn tạm bỏ qua để chạy hết các acc còn lại rồi tự quay lại thử lại acc đó.
 - **Chuyển các nút sang nhận diện hình ảnh (kèm đa tỉ lệ `FindMultiScale`)**: Nhận diện trực tiếp tâm ảnh cho 4 tab tài nguyên, `Tạo Đội`, `HÀNH QUÂN`, `BỎ`, `Liên minh`, 2 tab Quà liên minh, nút `ĐI`, `OK`, ô Email/Mật khẩu IGG, dấu `X` bảng và dấu `X` khung Chat thay vì bấm tọa độ cứng.
+- **Acc farm — Tự thả bù khi đang chờ lượt kế tiếp**: Trong lúc chờ tới giờ acc sau, nếu acc hiện đang đăng nhập có bật Thu thập mà thiếu đội (`< max`, ví dụ chưa đủ `5/5`) liên tục 2s, bot tự thả bù cho kín slot và đọc cập nhật lại thời gian đạo farm lâu nhất của acc đó.
 
 ### v1.0.7 (2026-12-28)
 - **Tạm dừng thông minh khi chạm/di chuột**: Khi bạn di chuyển chuột, bot tạm dừng ngay tại đúng thao tác đang chạy (đóng băng đồng hồ timeout, không giật chuột và không bắn lỗi rác vào log) rồi tự tiếp tục đúng bước đó sau khi chuột đứng yên **2 giây**.
