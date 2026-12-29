@@ -5,6 +5,14 @@ Tải file cài đặt mới nhất tại mục **Releases**.
 
 ## Lịch sử cập nhật (Patch Notes)
 
+### v1.0.8 (2026-12-29)
+- **Cập nhật địa chỉ bộ nhớ (offset) cho phiên bản game 1.64.5** (đã xác minh đọc sống trên `Doomsday_1.64.5`).
+- **Tự phục hồi 4 lớp & chạy liên tục không dừng trên máy yếu**:
+  - Tự bấm lại tại chỗ (`ClickAndWait`) nếu sau khi bấm màn hình chưa chuyển; chống khung hình đen/lỗi chụp `PrintWindow` 1 nhịp.
+  - Tự nhận diện màn hình kẹt (web IGG, khung Chat mở đè, AFK, dấu `X` vàng, nút quay lại, màn tải game) để tua ngược về điểm an toàn và chạy lại đúng bước/đạo/tác vụ vừa gián đoạn.
+  - **Không tự tắt bot** khi 1 acc gặp lỗi: lỗi tạm thời tự tua lại tối đa 3 lần (vẫn lỗi thì tạm hoãn 10 phút, captcha hoãn nhóm email 20 phút); lỗi chốt an toàn tạm bỏ qua để chạy hết các acc còn lại rồi tự quay lại thử lại acc đó.
+- **Chuyển các nút sang nhận diện hình ảnh (kèm đa tỉ lệ `FindMultiScale`)**: Nhận diện trực tiếp tâm ảnh cho 4 tab tài nguyên, `Tạo Đội`, `HÀNH QUÂN`, `BỎ`, `Liên minh`, 2 tab Quà liên minh, nút `ĐI`, `OK`, ô Email/Mật khẩu IGG, dấu `X` bảng và dấu `X` khung Chat thay vì bấm tọa độ cứng.
+
 ### v1.0.7 (2026-12-28)
 - **Tạm dừng thông minh khi chạm/di chuột**: Khi bạn di chuyển chuột, bot tạm dừng ngay tại đúng thao tác đang chạy (đóng băng đồng hồ timeout, không giật chuột và không bắn lỗi rác vào log) rồi tự tiếp tục đúng bước đó sau khi chuột đứng yên **2 giây**.
 - **Chờ tải màn hình tối đa 10 giây cho máy yếu**: Khi chuyển trang/mở bảng, nếu ảnh khớp bot bấm luôn; nếu máy yếu load chậm, bot kiên nhẫn chờ tối đa **10 giây** trên toàn bộ các module thay vì báo lỗi sớm sau `1–5s`.
