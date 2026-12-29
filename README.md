@@ -11,6 +11,7 @@ Tải file cài đặt mới nhất tại mục **Releases**.
   - **Tái sử dụng bộ đệm GDI (`ScreenCaptureService`)**: Không còn cấp phát/huỷ `~3.7 MB` DIB mỗi lần chụp.
   - **Không giành CPU với game & giảm nhịp lúc rảnh**: Giới hạn số luồng OpenCV + chạy luồng bot ở mức `BelowNormal`; tự hạ xuống `0.5 FPS` khi đang chờ rảnh (giảm ~75% CPU lúc đợi lượt sau) và bật lại tốc độ đầy đủ ngay khi có thao tác.
   - **Giảm I/O ổ cứng & mượt giao diện WPF**: Ghi log ở luồng nền không chặn UI, tắt ghi `metrics_*.csv` mặc định, tự dọn file log/ảnh cũ quá 7 ngày, giảm `Process.Refresh()` còn 2s/lần và throttle cập nhật số liệu UI (`1s`/lần, bỏ qua khi thu nhỏ).
+- **Thu thập (Auto-Farm) — Sửa lỗi bỏ sót nút `THU THẬP` khi bảng mỏ mở lệch bên trái**: Quét cả 2 vùng thông tin mỏ bên phải và bên trái màn hình thay vì chỉ quét nửa phải.
 
 ### v1.0.8 (2026-12-29)
 - **Cập nhật địa chỉ bộ nhớ (offset) cho phiên bản game 1.64.5** (đã xác minh đọc sống trên `Doomsday_1.64.5`).
