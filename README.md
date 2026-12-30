@@ -5,6 +5,12 @@ Tải file cài đặt mới nhất tại mục **Releases**.
 
 ## Lịch sử cập nhật (Patch Notes)
 
+### v1.0.11 (2026-12-30)
+- **Đổi tài khoản — Bắt buộc đối chiếu lại `ID Chỉ huy` & tự thoát kẹt acc lạ Lv1**:
+  - Sau khi vào game, bot tự mở lại Hồ sơ chỉ huy đối chiếu `ID Chỉ huy` thực tế; nếu sai ID thì tuyệt đối không chạy tác vụ trên acc sai, xoá phiên email cũ để ép đăng nhập lại từ đầu bằng *"Sử dụng IGG Account khác"*.
+  - Tự nhận biết và thoát khỏi màn chính acc mới Lv1 ngay cả khi acc đó chưa mở khóa nút `K.Vực` (bấm thẳng Avatar → Hồ sơ → Đổi tài khoản).
+  - Sửa `WaitForGame` chờ thấy reload thật trên máy yếu; siết ngưỡng `0.90` cho `ĐỔI TÀI KHOẢN` / `IGG Account` và đọc lại đúng dòng `gameId` trước mỗi lần bấm trong `PickId`.
+
 ### v1.0.10 (2026-12-30)
 - **Nhận diện nút đa tiêu chí (lõi icon HOẶC dải chữ — `BotContext.FindButton`)**: Khớp tiêu chí nào trước thì dừng ngay và bấm đúng tâm nút.
 - **Nút `Liên minh` — Sửa lỗi không nhận nút trên acc farm 4 nút**: Mở rộng vùng quét phủ trọn thanh dưới bên phải (`x = 680..1210`, hỗ trợ 3–6 nút), thêm lõi icon 2 bàn tay (`al_icon.png`, tránh chấm đỏ thông báo & không lệ thuộc ngôn ngữ) phối hợp cùng chữ `al_btn.png`, áp dụng đồng bộ cho cả 5 module (`AllianceGifts`, `Shipper`, `AllianceInfoModule`, `AllianceStatsModule`, `OtherGuildModule`).
