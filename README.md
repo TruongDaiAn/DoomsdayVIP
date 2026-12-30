@@ -5,6 +5,11 @@ Tải file cài đặt mới nhất tại mục **Releases**.
 
 ## Lịch sử cập nhật (Patch Notes)
 
+### v1.0.10 (2026-12-30)
+- **Nhận diện nút đa tiêu chí (lõi icon HOẶC dải chữ — `BotContext.FindButton`)**: Khớp tiêu chí nào trước thì dừng ngay và bấm đúng tâm nút.
+- **Nút `Liên minh` — Sửa lỗi không nhận nút trên acc farm 4 nút**: Mở rộng vùng quét phủ trọn thanh dưới bên phải (`x = 680..1210`, hỗ trợ 3–6 nút), thêm lõi icon 2 bàn tay (`al_icon.png`, tránh chấm đỏ thông báo & không lệ thuộc ngôn ngữ) phối hợp cùng chữ `al_btn.png`, áp dụng đồng bộ cho cả 5 module (`AllianceGifts`, `Shipper`, `AllianceInfoModule`, `AllianceStatsModule`, `OtherGuildModule`).
+- **Chuyển cảnh `K.Vực` / `Khu trú ẩn` (`ViewSwitch`)**: Bổ sung nhận diện bằng lõi icon ngôi nhà (`nav_shelter_icon.png`) phối hợp cùng dải chữ.
+
 ### v1.0.9 (2026-12-29)
 - **Tối ưu hiệu năng mạnh cho máy yếu (Gói 1)**:
   - **OpenCV nhanh hơn 6–25× ở các điểm nóng**: Khoanh vùng quét `ROI` cho `farm_search`, `farm_find`, `farm_cancel`, `farm_deploy_title`; chuyển `FindAll` sang lọc SIMD C++ (`Cv2.Compare` + `FindNonZero`); thêm cache ảnh scale cho `FindMultiScale` và dừng sớm (`early-exit`) cho `FindBest`.
